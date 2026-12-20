@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/logo.png" width="96" height="96" alt="Gemini-chan Pixel logo" />
   <h1>Gemini-chan Pixel</h1>
-  <p>Pixel-art Gemini-chan theme plugin for Google Antigravity.<br/>Christmas and winter scenes, dark and light, with a kitten or arctic fox in the corner.</p>
+  <p>Lightweight pixel-art Gemini-chan theme plugin for Google Antigravity.<br/>Christmas and winter scenes, dark and light, with a kitten or arctic fox in the corner.</p>
   <p><strong>English</strong> | <a href="README_CN.md">简体中文</a></p>
 </div>
 
@@ -17,7 +17,7 @@
 - Every ~22 seconds, Gemini-chan walks over and pats the kitten or fox, then stands back. If that gets distracting, switch to the `Quiet` preset -- she just breathes, blinks, and wags her tail.
 - Soft borderless pastel colors tuned for comfortable reading and coding.
 - Fitted to the real Antigravity window: the snowbank covers the gap under the input box, and the small props (gifts, candy cane, bunny, ice lantern) sit cleanly in or behind the input box as you toggle Overview.
-- Uses Antigravity's native theme plugin format. Switch back to `Default` anytime.
+- Lightweight native theme plugin: only the active preset's 2 animated WebPs load at runtime. Switch back to `Default` anytime.
 
 ## Install
 

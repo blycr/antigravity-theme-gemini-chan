@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/logo.png" width="96" height="96" alt="Gemini-chan Pixel logo" />
   <h1>Gemini-chan Pixel</h1>
-  <p>给 Google Antigravity 用的像素风 Gemini 娘主题插件。<br/>圣诞和冬日两套雪景，明暗各一套，右下角还带了只小猫或小白狐。</p>
+  <p>给 Google Antigravity 用的轻量像素风 Gemini 娘主题插件。<br/>圣诞和冬日两套雪景，明暗各一套，右下角还带了只小猫或小白狐。</p>
   <p><a href="README.md">English</a> | <strong>简体中文</strong></p>
 </div>
 
@@ -17,7 +17,7 @@
 - 每隔 22 秒左右，Gemini 娘会走过去摸一下旁边的小猫或白狐，摸完站回原位。觉得晃眼就换 `Quiet` 版，只剩呼吸、眨眼和慢摇尾巴。
 - 去掉了硬边框和竖线，粉彩底色，长时间看字、写代码都很柔和。
 - 照着真实窗口尺寸摆的位置：底下一整条雪坡遮住输入框下沿的缝隙；开关右上角 Overview 时，礼物盒、拐杖糖、雪兔和冰灯会完整藏入或露出输入框两侧。
-- 走官方原生插件机制，随时可以在设置里切回 `Default`。
+- 轻量原生插件，运行时仅加载当前预设那 2 张动图，随时可以在设置里切回 `Default`。
 
 ## 安装
 
