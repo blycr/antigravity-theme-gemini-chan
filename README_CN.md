@@ -23,29 +23,37 @@
 
 ### 方式一：直接让 Agent 装 **（推荐）**
 
-这主题本来就是 AI 搓出来的，装也直接丢给它就行。把下面这段发给 Antigravity 或你常用的 Agent：
+这主题本来就是 AI 搓出来的，装也直接丢给它就行。发给 Antigravity 或你常用的 Agent；只要圣诞、冬日或 Quiet 版，顺手跟它说一句：
 
 ```text
-帮我把 Antigravity 主题插件 https://github.com/blycr/antigravity-theme-gemini-chan 装到全局插件目录 ~/.gemini/config/plugins/gemini-pixel-noel；本机有 agy CLI 的话也可以直接用 `agy plugin install https://github.com/blycr/antigravity-theme-gemini-chan`。保持插件目录干净，确认装好后告诉我怎么切预设。
+帮我从 https://github.com/blycr/antigravity-theme-gemini-chan/releases/latest 装这个 Antigravity 主题插件（默认下 `full` 完整包，如果我指定了圣诞/冬日/Quiet/摸头就下对应的分包），解压到 ~/.gemini/config/plugins/gemini-pixel-noel。本机有 agy CLI 且要装完整包的话，也可以直接用 `agy plugin install https://github.com/blycr/antigravity-theme-gemini-chan`。确认目录干净、装好后告诉我怎么切预设。
 ```
 
-### 方式二：CLI
+### 方式二：去 [Releases](https://github.com/blycr/antigravity-theme-gemini-chan/releases/latest) 下压缩包
+
+不用 git 也不用 CLI。选一个下下来，把里面的 `gemini-pixel-noel` 文件夹解压到 `~/.gemini/config/plugins/`（Windows：`%USERPROFILE%\.gemini\config\plugins\`）。所有包共用同一个目录名，换包直接覆盖，不会多出一堆重复卡片。
+
+| 压缩包 | 包含预设（均为深浅成对） | 体积 |
+| :--- | :--- | :---: |
+| `gemini-chan-pixel-full-v4.0.0.zip` | 全部 8 套 **（推荐）** | `9.8 MiB` |
+| `gemini-chan-pixel-noel-v4.0.0.zip` | 圣诞 4 套（`Noel` + `Noel Quiet`） | `4.3 MiB` |
+| `gemini-chan-pixel-winter-v4.0.0.zip` | 冬日 4 套（`Winter` + `Winter Quiet`） | `5.5 MiB` |
+| `gemini-chan-pixel-headpat-v4.0.0.zip` | 摸头 4 套（`Noel` + `Winter`） | `8.1 MiB` |
+| `gemini-chan-pixel-quiet-v4.0.0.zip` | 安静 4 套（`Noel Quiet` + `Winter Quiet`） | `4.0 MiB` |
+
+### 方式三：CLI 或手动克隆（完整包）
 
 ```bash
 agy plugin install https://github.com/blycr/antigravity-theme-gemini-chan
 ```
 
-### 方式三：手动克隆
-
-macOS / Linux：
-
 ```bash
+# macOS / Linux
 git clone https://github.com/blycr/antigravity-theme-gemini-chan.git ~/.gemini/config/plugins/gemini-pixel-noel
 ```
 
-Windows PowerShell：
-
 ```powershell
+# Windows PowerShell
 git clone https://github.com/blycr/antigravity-theme-gemini-chan.git "$env:USERPROFILE\.gemini\config\plugins\gemini-pixel-noel"
 ```
 

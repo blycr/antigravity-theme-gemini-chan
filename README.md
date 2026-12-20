@@ -23,29 +23,37 @@
 
 ### 1. Ask your Agent **(Recommended)**
 
-This theme was made with AI, so letting an AI install it makes sense. Paste this into Antigravity (or another coding agent):
+This theme was made with AI, so letting an AI install it makes sense. Paste this into Antigravity (or another coding agent) — add "Noel only", "Winter only", or "Quiet only" if you don't want the full pack:
 
 ```text
-Install the Antigravity theme plugin from https://github.com/blycr/antigravity-theme-gemini-chan into ~/.gemini/config/plugins/gemini-pixel-noel (or run `agy plugin install https://github.com/blycr/antigravity-theme-gemini-chan` if the CLI is available). Leave out extra dev files, check that it installed cleanly, and tell me how to switch presets.
+Install the Antigravity theme plugin from https://github.com/blycr/antigravity-theme-gemini-chan/releases/latest (use the `full` zip by default, or the matching pack if I asked for one) into ~/.gemini/config/plugins/gemini-pixel-noel. If the `agy` CLI is available and I want the full pack, you can also run `agy plugin install https://github.com/blycr/antigravity-theme-gemini-chan`. Confirm it's clean with no extra dev files, then tell me where to pick a preset.
 ```
 
-### 2. CLI
+### 2. Download a zip from [Releases](https://github.com/blycr/antigravity-theme-gemini-chan/releases/latest)
+
+No git or CLI needed. Pick one zip and extract the `gemini-pixel-noel` folder into `~/.gemini/config/plugins/` (Windows: `%USERPROFILE%\.gemini\config\plugins\`). All packs share the same folder name, so swapping packs just overwrites the previous one without leaving duplicate plugin cards.
+
+| Package | Included (Dark & Light pairs) | Size |
+| :--- | :--- | :---: |
+| `gemini-chan-pixel-full-v4.0.0.zip` | All 8 presets **(Recommended)** | `9.8 MiB` |
+| `gemini-chan-pixel-noel-v4.0.0.zip` | Christmas 4 (`Noel` + `Noel Quiet`) | `4.3 MiB` |
+| `gemini-chan-pixel-winter-v4.0.0.zip` | Winter 4 (`Winter` + `Winter Quiet`) | `5.5 MiB` |
+| `gemini-chan-pixel-headpat-v4.0.0.zip` | Headpat 4 (`Noel` + `Winter`) | `8.1 MiB` |
+| `gemini-chan-pixel-quiet-v4.0.0.zip` | Calm 4 (`Noel Quiet` + `Winter Quiet`) | `4.0 MiB` |
+
+### 3. CLI or git clone (full pack)
 
 ```bash
 agy plugin install https://github.com/blycr/antigravity-theme-gemini-chan
 ```
 
-### 3. Manual clone
-
-macOS / Linux:
-
 ```bash
+# macOS / Linux
 git clone https://github.com/blycr/antigravity-theme-gemini-chan.git ~/.gemini/config/plugins/gemini-pixel-noel
 ```
 
-Windows PowerShell:
-
 ```powershell
+# Windows PowerShell
 git clone https://github.com/blycr/antigravity-theme-gemini-chan.git "$env:USERPROFILE\.gemini\config\plugins\gemini-pixel-noel"
 ```
 
