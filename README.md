@@ -1,79 +1,41 @@
 <div align="center">
   <img src="assets/logo.png" width="96" height="96" alt="Gemini-chan Pixel logo" />
   <h1>Gemini-chan Pixel</h1>
-  <p>A cozy animated pixel-art companion for Google Antigravity.<br/>Christmas &amp; Winter scenes, soft Dark &amp; Light moods, and occasional gentle headpats.</p>
+  <p>Pixel-art Gemini-chan theme plugin for Google Antigravity.<br/>Christmas and winter scenes, dark and light, with a kitten or arctic fox in the corner.</p>
   <p><strong>English</strong> | <a href="README_CN.md">简体中文</a></p>
-  <p>8 Ready-to-Use Presets &middot; Dark &amp; Light &middot; Safe Native Plugin &middot; CC BY-NC-SA 4.0</p>
-  <p><a href="#preview">Preview</a> &middot; <a href="#highlights">Highlights</a> &middot; <a href="#presets">Presets</a> &middot; <a href="#install">Install</a> &middot; <a href="#credits">Credits</a></p>
 </div>
 
 <p align="center">
-  <img src="docs/chat-preview.png" alt="Gemini-chan Pixel chat preview showing Overview closed and open states" width="100%" />
+  <img src="docs/chat-preview.png" alt="Gemini-chan Pixel chat view with Overview closed and open" width="100%" />
 </p>
 
-<p align="center"><em>Open or close the Overview panel and tiny winter props tuck cleanly behind the input box.</em></p>
+<p align="center"><sub>Chat view: Overview closed (left) and open (right).</sub></p>
 
----
+## What's in it
 
-<h2 id="highlights">Why You Will Like It</h2>
+- Two scenes, each in dark and light: Christmas (`Gemini Noel`, lights, sleigh, calico kitten) and winter (`Gemini Winter`, aurora, snow, arctic fox).
+- Every ~22 seconds, Gemini-chan walks over and pats the kitten or fox, then stands back. If that gets distracting, switch to the `Quiet` preset -- she just breathes, blinks, and wags her tail.
+- No heavy borders or vertical panel dividers. Pastel colors tuned so long chats and code stay readable.
+- Laid out around the real Antigravity window: the snowbank covers the strip under the input box, and the small props (gifts, candy cane, bunny, ice lantern) slide behind the input box when you toggle the Overview panel instead of getting cut in half.
+- Standard theme plugin, no changes to app files. Switch back to `Default` anytime.
 
-| Highlight | What you get |
-| :--- | :--- |
-| **A tiny friend who keeps you company** | Gemini-chan hangs out in the corner with a calico kitten (Christmas) or an arctic fox (Winter). Every 20 seconds or so, she steps over for a gentle headpat and a quiet smile. |
-| **Calm mode for deep focus** | Want zero distractions while reading or coding? Switch to a `Quiet` preset for soft breathing, blinking, and a slow tail wag without any headpats. |
-| **Soft colors for day and night** | Clean, borderless pastel surfaces with no harsh boxes or glare, tuned so long chats and code stay comfortable to read in both Dark and Light modes. |
-| **Built around your real layout** | The rolling snowbank seals neatly under the input box, and small props (gifts, candy cane, bunny, ice lantern) sit cleanly out of the way when panels open or close. |
-| **Safe and effortless to remove** | Uses Antigravity's official theme plugin format. It never modifies app files, survives updates, and reverts to `Default` in two clicks. |
+## Install
 
----
+### 1. Ask your Agent **(Recommended)**
 
-<h2 id="preview">Preview</h2>
-
-### Home Screen
-Starry skies, Santa's sleigh, pixel auroras, and a strolling Gemini-chan leaving footprints below the greeting bar.
-
-<img src="docs/home-preview.png" alt="Gemini-chan Pixel home screen previews in dark and light modes" width="100%" />
-
-### Gentle Headpat Moments (3x Zoom)
-Rare enough to stay charming rather than distracting: she quietly watches the chat, turns over, smiles gently, and gives a soft pat.
-
-<img src="docs/headpat-keyframes.png" alt="Close-up keyframes of the headpat animation" width="100%" />
-
-### Snow &amp; Ground Details (3x Zoom)
-Soft shadows, drifted snow collars, and gentle warm bounce light settle every tree, lantern, gift box, and paw into the snow.
-
-<img src="docs/ground-contact-detail.png" alt="Close-up of ground contact shadows and snow collars" width="100%" />
-
----
-
-<h2 id="presets">Choose Your Mood</h2>
-
-| Preset | Modes | Vibe | Companion |
-| :--- | :--- | :--- | :--- |
-| `Gemini Noel` | Dark &amp; Light | Warm fairy lights, Santa sleigh, gifts &amp; candy cane | Calico kitten (occasional headpat) |
-| `Gemini Noel Quiet` | Dark &amp; Light | Same cozy Christmas scene, extra calm | Calico kitten (breathing only) |
-| `Gemini Winter` | Dark &amp; Light | Glowing aurora, falling snow, bunny &amp; ice lantern | Arctic fox (occasional headpat) |
-| `Gemini Winter Quiet` | Dark &amp; Light | Same peaceful winter scene, extra calm | Arctic fox (breathing only) |
-
----
-
-<h2 id="install">Install</h2>
-
-### Option 1: Let Your Agent Install It **(Recommended)**
-
-This project was built with AI, and in the AI era the easiest way to install it is simply asking your Agent. Copy and paste the prompt below into Antigravity (or your preferred coding agent):
+This theme was made with AI, so letting an AI install it makes sense. Paste this into Antigravity (or another coding agent):
 
 ```text
-Please install the Antigravity theme plugin from https://github.com/blycr/gemini-chan-pixel-theme into my global plugins folder (~/.gemini/config/plugins/gemini-pixel-noel), or run `agy plugin install https://github.com/blycr/gemini-chan-pixel-theme` if the CLI is available. Keep the plugin folder clean (no extra dev files), confirm it is installed properly, and tell me how to switch presets.
+Install the Antigravity theme plugin from https://github.com/blycr/gemini-chan-pixel-theme into ~/.gemini/config/plugins/gemini-pixel-noel (or run `agy plugin install https://github.com/blycr/gemini-chan-pixel-theme` if the CLI is available). Leave out extra dev files, check that it installed cleanly, and tell me how to switch presets.
 ```
 
-### Option 2: Antigravity CLI
+### 2. CLI
 
 ```bash
 agy plugin install https://github.com/blycr/gemini-chan-pixel-theme
 ```
 
-### Option 3: Manual Clone
+### 3. Manual clone
 
 macOS / Linux:
 
@@ -87,44 +49,61 @@ Windows PowerShell:
 git clone https://github.com/blycr/gemini-chan-pixel-theme.git "$env:USERPROFILE\.gemini\config\plugins\gemini-pixel-noel"
 ```
 
-### Apply the Theme
+After installing, open **Settings > Appearance > Preset** (or the plugin card in **Customizations**) and pick one. Restart or refresh once if it doesn't show up right away.
 
-Open **Settings > Appearance > Preset** (or the plugin card under **Customizations**) and pick any `Gemini Noel` or `Gemini Winter` preset. If it does not appear immediately after installation, refresh or restart Antigravity once.
+## Presets
 
----
+| Preset | Dark / Light | What's on screen |
+| :--- | :--- | :--- |
+| `Gemini Noel` | Both | Lights, sleigh, gifts & candy cane, calico kitten (headpat every ~22s) |
+| `Gemini Noel Quiet` | Both | Same scene, no headpat |
+| `Gemini Winter` | Both | Aurora, snow, bunny & ice lantern, arctic fox (headpat every ~22s) |
+| `Gemini Winter Quiet` | Both | Same scene, no headpat |
 
-## Good to Know
+## More screenshots
 
-- **Can I click to pet her or adjust the pat speed?** Antigravity's native themes only support looping background images without scripts or click events. If you want a stiller screen, switch to one of the `Quiet` presets.
-- **Why is the Home greeting bar still there?** Antigravity always shows that frosted pill whenever a Home wallpaper is set, so the scene fills the sky above it and places the village neatly below.
-- **How do I go back to the original look?** Open **Settings > Appearance > Preset** and select `Default` anytime.
+**Home screen** (with Antigravity's vertical fade mask applied):
+
+![Home previews in dark and light](docs/home-preview.png)
+
+**Headpat frames** (3x zoom):
+
+![Headpat animation keyframes](docs/headpat-keyframes.png)
+
+**Ground contact** (3x zoom):
+
+![Snowbank and ground contact details](docs/ground-contact-detail.png)
+
+## Notes
+
+- Antigravity doesn't run scripts or pointer events on theme wallpapers, so you can't click to pet her or change the interval. Pick a `Quiet` preset if you want less motion.
+- The centered greeting pill on the Home page is drawn by Antigravity whenever a Home wallpaper is set. The sky fills the top half and the village sits underneath it.
+- To revert, set **Settings > Appearance > Preset** back to `Default`.
 
 <details>
-<summary><strong>Technical Specs (for developers &amp; curious minds)</strong></summary>
+<summary>Specs &amp; file sizes</summary>
 
-- **Native plugin structure**: `plugin.json` + 8 preset files in `themes/*.json` + 12 animated assets in `assets/*.webp`. No `app.asar` patches and no injected JavaScript.
-- **Crisp pixel rendering**: `576x324` lossless animated WebPs displayed with `rendering: "pixelated"` (nearest-neighbor scaling) so sprites stay sharp at any window size.
-- **Animation loops**:
-  - Home (`home-*.webp`): `48` frames at `170ms` (`8.16s`)
-  - Chat with headpat (`chat-*.webp`): `112` frames at `200ms` (`22.4s`)
-  - Chat Quiet (`chat-*-quiet-*.webp`): `32` frames at `220ms` (`7.04s`)
-- **Palette &amp; readability**: transparent `cardBorder` (`#00000000`), ~4% soft dividers, no vertical `chatColumn` framing rails, and WCAG AA+ verified contrast across UI text, controls, status badges, and all 18 Prism syntax tokens.
-- **Asset footprint**: well within Antigravity's `4 MiB` per-file limit (`home-*.webp`: `414.7 - 754.0 KiB`, `chat-*.webp`: `1,148.2 - 2,351.7 KiB`, `chat-*-quiet-*.webp`: `306.6 - 680.7 KiB`; `9.80 MiB` total on disk, only 2 WebPs loaded per active preset).
+- Files: `plugin.json`, 8 presets under `themes/*.json`, 12 lossless animated WebPs under `assets/*.webp`. No `app.asar` edits, no JS injection.
+- Canvas: `576x324` with `rendering: "pixelated"`.
+- Loops:
+  - `home-*.webp`: 48 frames @ 170ms (`8.16s`)
+  - `chat-*.webp`: 112 frames @ 200ms (`22.4s`)
+  - `chat-*-quiet-*.webp`: 32 frames @ 220ms (`7.04s`)
+- Palette: transparent `cardBorder` (`#00000000`), ~4% dividers, no `chatColumn` rails; checked WCAG AA+ contrast across UI text and 18 Prism syntax tokens.
+- Sizes: `414.7 - 754.0 KiB` (home), `1,148.2 - 2,351.7 KiB` (chat), `306.6 - 680.7 KiB` (quiet). `9.80 MiB` total on disk; only the active preset's 2 WebPs load at runtime (Antigravity limit is `4 MiB` per file).
 
 </details>
 
----
+## Credits
 
-<h2 id="credits">Credits &amp; Inspiration</h2>
+See [CREDITS.md](CREDITS.md) for the full list.
 
-Full attribution details live in [CREDITS.md](CREDITS.md).
-
-- Pixel sprites: [yiqiangchen2026/pixel-ai-chan](https://github.com/yiqiangchen2026/pixel-ai-chan) (`CC BY-NC-SA 4.0`)
-- Original character design: ZipZipPipe ([Bilibili](https://space.bilibili.com/4168597))
-- Upstream character sheet: [lmy414/ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets) (`CC BY-NC-SA 4.0`)
-- Sprite workflow &amp; CC0 mannequins: [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft)
+- Sprites: [yiqiangchen2026/pixel-ai-chan](https://github.com/yiqiangchen2026/pixel-ai-chan) (`CC BY-NC-SA 4.0`)
+- Character design: ZipZipPipe ([Bilibili](https://space.bilibili.com/4168597))
+- Character sheet: [lmy414/ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets) (`CC BY-NC-SA 4.0`)
+- Sprite pipeline & CC0 mannequins: [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft)
 - Inspiration: [JsonLee12138/jolio-noel](https://github.com/JsonLee12138/jolio-noel), [catppuccin/catppuccin](https://github.com/catppuccin/catppuccin), [SleepyCatHey/CozyPixels](https://github.com/SleepyCatHey/CozyPixels)
 
 ## License
 
-Released under **CC BY-NC-SA 4.0** (Attribution-NonCommercial-ShareAlike) to match the upstream sprite and character-sheet licenses. See [LICENSE](LICENSE).
+**CC BY-NC-SA 4.0** (to match the upstream sprites and character sheet). See [LICENSE](LICENSE).
