@@ -15,23 +15,24 @@
 
 - Two scenes, each in dark and light: Christmas (`Gemini Noel`, lights, sleigh, calico kitten) and winter (`Gemini Winter`, aurora, snow, arctic fox).
 - Every ~22 seconds, Gemini-chan walks over and pats the kitten or fox, then stands back. If that gets distracting, switch to the `Quiet` preset -- she just breathes, blinks, and wags her tail.
-- No heavy borders or vertical panel dividers. Pastel colors tuned so long chats and code stay readable.
-- Laid out around the real Antigravity window: the snowbank covers the strip under the input box, and the small props (gifts, candy cane, bunny, ice lantern) slide behind the input box when you toggle the Overview panel instead of getting cut in half.
-- Standard theme plugin, no changes to app files. Switch back to `Default` anytime.
+- Soft borderless pastel colors tuned for comfortable reading and coding.
+- Fitted to the real Antigravity window: the snowbank covers the gap under the input box, and the small props (gifts, candy cane, bunny, ice lantern) sit cleanly in or behind the input box as you toggle Overview.
+- Uses Antigravity's native theme plugin format. Switch back to `Default` anytime.
 
 ## Install
 
-### 1. Ask your Agent **(Recommended)**
-
-This theme was made with AI, so letting an AI install it makes sense. Paste this into Antigravity (or another coding agent) — add "Noel only", "Winter only", or "Quiet only" if you don't want the full pack:
+Paste this into Antigravity (or any coding agent), then pick a preset under **Settings > Appearance > Preset**:
 
 ```text
-Install the Antigravity theme plugin from https://github.com/blycr/antigravity-theme-gemini-chan/releases/latest (use the `full` zip by default, or the matching pack if I asked for one) into ~/.gemini/config/plugins/gemini-pixel-noel. If the `agy` CLI is available and I want the full pack, you can also run `agy plugin install https://github.com/blycr/antigravity-theme-gemini-chan`. Confirm it's clean with no extra dev files, then tell me where to pick a preset.
+Install the Antigravity theme plugin from https://github.com/blycr/antigravity-theme-gemini-chan into ~/.gemini/config/plugins/gemini-pixel-noel (grab the `full` zip from Releases by default, or the matching pack if I specify Noel, Winter, Headpat, or Quiet).
 ```
 
-### 2. Download a zip from [Releases](https://github.com/blycr/antigravity-theme-gemini-chan/releases/latest)
+<details>
+<summary>Manual install (Release zips / CLI / git)</summary>
 
-No git or CLI needed. Pick one zip and extract the `gemini-pixel-noel` folder into `~/.gemini/config/plugins/` (Windows: `%USERPROFILE%\.gemini\config\plugins\`). All packs share the same folder name, so swapping packs just overwrites the previous one without leaving duplicate plugin cards.
+### Download from [Releases](https://github.com/blycr/antigravity-theme-gemini-chan/releases/latest)
+
+Extract the `gemini-pixel-noel` folder inside your chosen zip to `~/.gemini/config/plugins/` (Windows: `%USERPROFILE%\.gemini\config\plugins\`). All packs share the same folder name, so swapping packs cleanly replaces the previous one.
 
 | Package | Included (Dark & Light pairs) | Size |
 | :--- | :--- | :---: |
@@ -41,7 +42,7 @@ No git or CLI needed. Pick one zip and extract the `gemini-pixel-noel` folder in
 | `gemini-chan-pixel-headpat-v4.0.0.zip` | Headpat 4 (`Noel` + `Winter`) | `8.1 MiB` |
 | `gemini-chan-pixel-quiet-v4.0.0.zip` | Calm 4 (`Noel Quiet` + `Winter Quiet`) | `4.0 MiB` |
 
-### 3. CLI or git clone (full pack)
+### CLI or git clone (full pack)
 
 ```bash
 agy plugin install https://github.com/blycr/antigravity-theme-gemini-chan
@@ -57,16 +58,18 @@ git clone https://github.com/blycr/antigravity-theme-gemini-chan.git ~/.gemini/c
 git clone https://github.com/blycr/antigravity-theme-gemini-chan.git "$env:USERPROFILE\.gemini\config\plugins\gemini-pixel-noel"
 ```
 
-After installing, open **Settings > Appearance > Preset** (or the plugin card in **Customizations**) and pick one. Restart or refresh once if it doesn't show up right away.
+Refresh or restart Antigravity once if the plugin takes a moment to appear.
+
+</details>
 
 ## Presets
 
 | Preset | Dark / Light | What's on screen |
 | :--- | :--- | :--- |
 | `Gemini Noel` | Both | Lights, sleigh, gifts & candy cane, calico kitten (headpat every ~22s) |
-| `Gemini Noel Quiet` | Both | Same scene, no headpat |
+| `Gemini Noel Quiet` | Both | Same scene, idle breathing only |
 | `Gemini Winter` | Both | Aurora, snow, bunny & ice lantern, arctic fox (headpat every ~22s) |
-| `Gemini Winter Quiet` | Both | Same scene, no headpat |
+| `Gemini Winter Quiet` | Both | Same scene, idle breathing only |
 
 ## More screenshots
 
@@ -84,14 +87,14 @@ After installing, open **Settings > Appearance > Preset** (or the plugin card in
 
 ## Notes
 
-- Antigravity doesn't run scripts or pointer events on theme wallpapers, so you can't click to pet her or change the interval. Pick a `Quiet` preset if you want less motion.
+- Theme wallpapers play looping images only (Antigravity keeps scripts and click events off here), so pick a `Quiet` preset whenever you prefer a calmer screen.
 - The centered greeting pill on the Home page is drawn by Antigravity whenever a Home wallpaper is set. The sky fills the top half and the village sits underneath it.
 - To revert, set **Settings > Appearance > Preset** back to `Default`.
 
 <details>
 <summary>Specs &amp; file sizes</summary>
 
-- Files: `plugin.json`, 8 presets under `themes/*.json`, 12 lossless animated WebPs under `assets/*.webp`. No `app.asar` edits, no JS injection.
+- Files: `plugin.json`, 8 presets under `themes/*.json`, 12 lossless animated WebPs under `assets/*.webp`. Pure JSON config and image assets.
 - Canvas: `576x324` with `rendering: "pixelated"`.
 - Loops:
   - `home-*.webp`: 48 frames @ 170ms (`8.16s`)

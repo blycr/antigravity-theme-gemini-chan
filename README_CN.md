@@ -15,25 +15,26 @@
 
 - 两套雪景，深色和浅色都有：圣诞（`Gemini Noel`，暖色灯串、驯鹿雪橇、小三花猫）和冬日（`Gemini Winter`，极光、雪地、小白狐）。
 - 每隔 22 秒左右，Gemini 娘会走过去摸一下旁边的小猫或白狐，摸完站回原位。觉得晃眼就换 `Quiet` 版，只剩呼吸、眨眼和慢摇尾巴。
-- 去掉了硬边框和竖线，粉彩底色，平时看字、写代码不刺眼。
-- 照着真实窗口尺寸摆的位置：底下一整条雪坡把输入框下沿那条缝挡住了；开关右上角 Overview 时，礼物盒、拐杖糖、雪兔和冰灯会完整藏进或露出输入框旁边，不会切一半。
-- 走官方主题插件机制，不改客户端文件，不想用了切回 `Default` 就行。
+- 去掉了硬边框和竖线，粉彩底色，长时间看字、写代码都很柔和。
+- 照着真实窗口尺寸摆的位置：底下一整条雪坡遮住输入框下沿的缝隙；开关右上角 Overview 时，礼物盒、拐杖糖、雪兔和冰灯会完整藏入或露出输入框两侧。
+- 走官方原生插件机制，随时可以在设置里切回 `Default`。
 
 ## 安装
 
-### 方式一：直接让 Agent 装 **（推荐）**
-
-这主题本来就是 AI 搓出来的，装也直接丢给它就行。发给 Antigravity 或你常用的 Agent；只要圣诞、冬日或 Quiet 版，顺手跟它说一句：
+把下面这句话发给你的 Antigravity（或者别的 Agent），装完去 **Settings > Appearance > Preset** 选一套即可：
 
 ```text
-帮我从 https://github.com/blycr/antigravity-theme-gemini-chan/releases/latest 装这个 Antigravity 主题插件（默认下 `full` 完整包，如果我指定了圣诞/冬日/Quiet/摸头就下对应的分包），解压到 ~/.gemini/config/plugins/gemini-pixel-noel。本机有 agy CLI 且要装完整包的话，也可以直接用 `agy plugin install https://github.com/blycr/antigravity-theme-gemini-chan`。确认目录干净、装好后告诉我怎么切预设。
+帮我安装 Antigravity 主题插件 https://github.com/blycr/antigravity-theme-gemini-chan（默认装完整包；如果我指定了圣诞、冬日、摸头或 Quiet 版，就去 Releases 下对应压缩包），放到 ~/.gemini/config/plugins/gemini-pixel-noel。
 ```
 
-### 方式二：去 [Releases](https://github.com/blycr/antigravity-theme-gemini-chan/releases/latest) 下压缩包
+<details>
+<summary>手动安装（Release 压缩包 / CLI / git）</summary>
 
-不用 git 也不用 CLI。选一个下下来，把里面的 `gemini-pixel-noel` 文件夹解压到 `~/.gemini/config/plugins/`（Windows：`%USERPROFILE%\.gemini\config\plugins\`）。所有包共用同一个目录名，换包直接覆盖，不会多出一堆重复卡片。
+### 从 [Releases](https://github.com/blycr/antigravity-theme-gemini-chan/releases/latest) 下载压缩包
 
-| 压缩包 | 包含预设（均为深浅成对） | 体积 |
+选一个压缩包，把里面的 `gemini-pixel-noel` 文件夹解压到 `~/.gemini/config/plugins/`（Windows：`%USERPROFILE%\.gemini\config\plugins\`）。所有包共用同一个目录名，换包直接覆盖原目录，插件列表里始终保持一张卡片。
+
+| 压缩包 | 包含预设（深浅成对） | 体积 |
 | :--- | :--- | :---: |
 | `gemini-chan-pixel-full-v4.0.0.zip` | 全部 8 套 **（推荐）** | `9.8 MiB` |
 | `gemini-chan-pixel-noel-v4.0.0.zip` | 圣诞 4 套（`Noel` + `Noel Quiet`） | `4.3 MiB` |
@@ -41,7 +42,7 @@
 | `gemini-chan-pixel-headpat-v4.0.0.zip` | 摸头 4 套（`Noel` + `Winter`） | `8.1 MiB` |
 | `gemini-chan-pixel-quiet-v4.0.0.zip` | 安静 4 套（`Noel Quiet` + `Winter Quiet`） | `4.0 MiB` |
 
-### 方式三：CLI 或手动克隆（完整包）
+### CLI 或 git 克隆（完整包）
 
 ```bash
 agy plugin install https://github.com/blycr/antigravity-theme-gemini-chan
@@ -57,16 +58,18 @@ git clone https://github.com/blycr/antigravity-theme-gemini-chan.git ~/.gemini/c
 git clone https://github.com/blycr/antigravity-theme-gemini-chan.git "$env:USERPROFILE\.gemini\config\plugins\gemini-pixel-noel"
 ```
 
-装完去 **Settings > Appearance > Preset**（或者 **Customizations** 面板里）选一套就行。没立刻刷出来的话，重启或刷新一下客户端。
+装完若暂时没刷出来，刷新或重启一次客户端即可。
+
+</details>
 
 ## 预设
 
 | 预设 | 深浅色 | 画面内容 |
 | :--- | :--- | :--- |
 | `Gemini Noel` | 都有 | 彩灯、雪橇、礼物盒与拐杖糖、小三花猫（约 22 秒摸一次头） |
-| `Gemini Noel Quiet` | 都有 | 同款画面，不摸头 |
+| `Gemini Noel Quiet` | 都有 | 同款画面，纯待机陪伴 |
 | `Gemini Winter` | 都有 | 极光、雪地、雪兔与冰灯、小白狐（约 22 秒摸一次头） |
-| `Gemini Winter Quiet` | 都有 | 同款画面，不摸头 |
+| `Gemini Winter Quiet` | 都有 | 同款画面，纯待机陪伴 |
 
 ## 更多截图
 
@@ -84,14 +87,14 @@ git clone https://github.com/blycr/antigravity-theme-gemini-chan.git "$env:USERP
 
 ## 说明
 
-- 客户端限制主题壁纸不能跑脚本，也没法响应鼠标，所以点不了摸头，也调不了频率。嫌动得多就换 `Quiet` 版。
-- 只要设了主页壁纸，中间那条问候语胶囊就会一直留着，这是客户端自带的。所以把主景放天上，小镇放到胶囊下面。
-- 想换回默认外观，在 **Settings > Appearance > Preset** 里选 `Default`。
+- 官方壁纸仅播放循环动图，想要更安静的画面直接选 `Quiet` 版即可。
+- 设了主页壁纸后，客户端自带的问候语胶囊会固定显示，因此把主景放在上方天空，小镇挪到了胶囊下面。
+- 随时可以在 **Settings > Appearance > Preset** 里切回 `Default`。
 
 <details>
 <summary>参数和体积</summary>
 
-- 文件构成：`plugin.json`、`themes/*.json`（8 个预设）、`assets/*.webp`（12 张无损动图）。不改 `app.asar`，不注入脚本。
+- 文件构成：`plugin.json`、`themes/*.json`（8 个预设）、`assets/*.webp`（12 张无损动图），纯配置与动图资源。
 - 尺寸与渲染：`576x324`，`rendering: "pixelated"`。
 - 动画循环：
   - `home-*.webp`：48 帧 @ 170ms（`8.16s`）
