@@ -26,13 +26,13 @@
 这主题本来就是 AI 搓出来的，装也直接丢给它就行。把下面这段发给 Antigravity 或你常用的 Agent：
 
 ```text
-帮我把 Antigravity 主题插件 https://github.com/blycr/gemini-chan-pixel-theme 装到全局插件目录 ~/.gemini/config/plugins/gemini-pixel-noel；本机有 agy CLI 的话也可以直接用 `agy plugin install https://github.com/blycr/gemini-chan-pixel-theme`。保持插件目录干净，确认装好后告诉我怎么切预设。
+帮我把 Antigravity 主题插件 https://github.com/blycr/antigravity-theme-gemini-chan 装到全局插件目录 ~/.gemini/config/plugins/gemini-pixel-noel；本机有 agy CLI 的话也可以直接用 `agy plugin install https://github.com/blycr/antigravity-theme-gemini-chan`。保持插件目录干净，确认装好后告诉我怎么切预设。
 ```
 
 ### 方式二：CLI
 
 ```bash
-agy plugin install https://github.com/blycr/gemini-chan-pixel-theme
+agy plugin install https://github.com/blycr/antigravity-theme-gemini-chan
 ```
 
 ### 方式三：手动克隆
@@ -40,13 +40,13 @@ agy plugin install https://github.com/blycr/gemini-chan-pixel-theme
 macOS / Linux：
 
 ```bash
-git clone https://github.com/blycr/gemini-chan-pixel-theme.git ~/.gemini/config/plugins/gemini-pixel-noel
+git clone https://github.com/blycr/antigravity-theme-gemini-chan.git ~/.gemini/config/plugins/gemini-pixel-noel
 ```
 
 Windows PowerShell：
 
 ```powershell
-git clone https://github.com/blycr/gemini-chan-pixel-theme.git "$env:USERPROFILE\.gemini\config\plugins\gemini-pixel-noel"
+git clone https://github.com/blycr/antigravity-theme-gemini-chan.git "$env:USERPROFILE\.gemini\config\plugins\gemini-pixel-noel"
 ```
 
 装完去 **Settings > Appearance > Preset**（或者 **Customizations** 面板里）选一套就行。没立刻刷出来的话，重启或刷新一下客户端。

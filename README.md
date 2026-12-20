@@ -26,13 +26,13 @@
 This theme was made with AI, so letting an AI install it makes sense. Paste this into Antigravity (or another coding agent):
 
 ```text
-Install the Antigravity theme plugin from https://github.com/blycr/gemini-chan-pixel-theme into ~/.gemini/config/plugins/gemini-pixel-noel (or run `agy plugin install https://github.com/blycr/gemini-chan-pixel-theme` if the CLI is available). Leave out extra dev files, check that it installed cleanly, and tell me how to switch presets.
+Install the Antigravity theme plugin from https://github.com/blycr/antigravity-theme-gemini-chan into ~/.gemini/config/plugins/gemini-pixel-noel (or run `agy plugin install https://github.com/blycr/antigravity-theme-gemini-chan` if the CLI is available). Leave out extra dev files, check that it installed cleanly, and tell me how to switch presets.
 ```
 
 ### 2. CLI
 
 ```bash
-agy plugin install https://github.com/blycr/gemini-chan-pixel-theme
+agy plugin install https://github.com/blycr/antigravity-theme-gemini-chan
 ```
 
 ### 3. Manual clone
@@ -40,13 +40,13 @@ agy plugin install https://github.com/blycr/gemini-chan-pixel-theme
 macOS / Linux:
 
 ```bash
-git clone https://github.com/blycr/gemini-chan-pixel-theme.git ~/.gemini/config/plugins/gemini-pixel-noel
+git clone https://github.com/blycr/antigravity-theme-gemini-chan.git ~/.gemini/config/plugins/gemini-pixel-noel
 ```
 
 Windows PowerShell:
 
 ```powershell
-git clone https://github.com/blycr/gemini-chan-pixel-theme.git "$env:USERPROFILE\.gemini\config\plugins\gemini-pixel-noel"
+git clone https://github.com/blycr/antigravity-theme-gemini-chan.git "$env:USERPROFILE\.gemini\config\plugins\gemini-pixel-noel"
 ```
 
 After installing, open **Settings > Appearance > Preset** (or the plugin card in **Customizations**) and pick one. Restart or refresh once if it doesn't show up right away.
