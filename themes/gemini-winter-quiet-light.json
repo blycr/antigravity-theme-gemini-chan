@@ -1,0 +1,57 @@
+{
+  "id": "gemini-winter-quiet-light",
+  "label": "Gemini Winter Quiet",
+  "mode": "light",
+  "seeds": {
+    "background": "#f2f6fc",
+    "foreground": "#252f45",
+    "primary": "#3863b5",
+    "primaryForeground": "#f7faff",
+    "codeForeground": "#1a6168",
+    "sidebar": "#e6edf8",
+    "card": "#fbfdff",
+    "homeGlow": "#9ec2f520",
+    "border": "#252f450a",
+    "cardBorder": "#00000000",
+    "link": "#2c5ca8",
+    "success": "#23694e",
+    "warning": "#87570e",
+    "error": "#a83454",
+    "sidebarStrong": "#dae3f2",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#252f451a",
+    "cardBorderStrong": "#3863b51c"
+  },
+  "syntax": {
+    "comment": "#626f87",
+    "punctuation": "#5c6880",
+    "property": "#24599e",
+    "deleted": "#a83454",
+    "inserted": "#23694e",
+    "tag": "#9e385c",
+    "constant": "#6640a3",
+    "number": "#87540f",
+    "string": "#236647",
+    "attrName": "#2b5b8c",
+    "builtin": "#186168",
+    "operator": "#5b6780",
+    "variable": "#29344c",
+    "attrValue": "#216350",
+    "keyword": "#733da3",
+    "function": "#2557ad",
+    "className": "#1a6366",
+    "regex": "#963676"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-winter-light.webp",
+      "rendering": "pixelated",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-winter-quiet-light.webp",
+      "rendering": "pixelated",
+      "opacity": 1
+    }
+  }
+}

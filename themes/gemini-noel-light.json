@@ -1,0 +1,57 @@
+{
+  "id": "gemini-noel-light",
+  "label": "Gemini Noel",
+  "mode": "light",
+  "seeds": {
+    "background": "#faf4f2",
+    "foreground": "#362a40",
+    "primary": "#8f4bb8",
+    "primaryForeground": "#fdf9ff",
+    "codeForeground": "#22635f",
+    "sidebar": "#f2e9e9",
+    "card": "#fffbfe",
+    "homeGlow": "#e0a3c822",
+    "border": "#362a400a",
+    "cardBorder": "#00000000",
+    "link": "#3c5eb3",
+    "success": "#246e4c",
+    "warning": "#8d580d",
+    "error": "#b03252",
+    "sidebarStrong": "#e8dddd",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#362a401a",
+    "cardBorderStrong": "#8f4bb81c"
+  },
+  "syntax": {
+    "comment": "#72647c",
+    "punctuation": "#6a5c75",
+    "property": "#2c5ca6",
+    "deleted": "#b03252",
+    "inserted": "#246e4c",
+    "tag": "#a8385c",
+    "constant": "#994e1c",
+    "number": "#8e550e",
+    "string": "#266b48",
+    "attrName": "#825614",
+    "builtin": "#1d6666",
+    "operator": "#6d5b78",
+    "variable": "#3b2f45",
+    "attrValue": "#236650",
+    "keyword": "#7e3fb0",
+    "function": "#2b56ad",
+    "className": "#85520f",
+    "regex": "#9c3876"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-noel-light.webp",
+      "rendering": "pixelated",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-noel-light.webp",
+      "rendering": "pixelated",
+      "opacity": 1
+    }
+  }
+}

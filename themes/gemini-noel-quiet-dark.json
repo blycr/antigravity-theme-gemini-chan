@@ -1,0 +1,57 @@
+{
+  "id": "gemini-noel-quiet-dark",
+  "label": "Gemini Noel Quiet",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1a1626",
+    "foreground": "#f1eaf5",
+    "primary": "#d9a7f5",
+    "primaryForeground": "#1d1329",
+    "codeForeground": "#9adbc9",
+    "sidebar": "#14111f",
+    "card": "#231e33",
+    "homeGlow": "#d9a7f522",
+    "border": "#f1e4ff0a",
+    "cardBorder": "#00000000",
+    "link": "#a8c7fa",
+    "success": "#92d6b0",
+    "warning": "#f5cc84",
+    "error": "#f58ea8",
+    "sidebarStrong": "#100d18",
+    "cardStrong": "#2a243d",
+    "borderStrong": "#f1e4ff18",
+    "cardBorderStrong": "#d9a7f51c"
+  },
+  "syntax": {
+    "comment": "#948aa8",
+    "punctuation": "#aba1bd",
+    "property": "#9dc6f7",
+    "deleted": "#f58ea8",
+    "inserted": "#92d6b0",
+    "tag": "#f59bb5",
+    "constant": "#f7c294",
+    "number": "#f7c988",
+    "string": "#9ee0b8",
+    "attrName": "#f2cf94",
+    "builtin": "#8fdcd6",
+    "operator": "#c8bed9",
+    "variable": "#efe8f5",
+    "attrValue": "#a8e0c2",
+    "keyword": "#dca6f5",
+    "function": "#a4c8fc",
+    "className": "#f5d08a",
+    "regex": "#f7a8cf"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-noel-dark.webp",
+      "rendering": "pixelated",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-noel-quiet-dark.webp",
+      "rendering": "pixelated",
+      "opacity": 1
+    }
+  }
+}
